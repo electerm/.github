@@ -48,6 +48,7 @@ Open-sourced terminal/ssh/sftp/telnet/serialport/RDP/VNC/Spice/ftp client(linux,
 - [Homepage](https://electerm.org)
 - [sourceforge](https://sourceforge.net/projects/electerm.mirror/files/)
 - [github releases](https://github.com/electerm/electerm/releases)
+- [Google Play](https://play.google.com/store/apps/details?id=org.electerm.electerm)
 
 ## Install
 
