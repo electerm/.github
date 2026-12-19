@@ -50,6 +50,8 @@ electerm is an open-source terminal for Windows, macOS, Linux, Android, HarmonyO
 <div>🤖 <strong><a href="https://ai.electerm.org">electerm AI</a></strong> — Free AI for electerm users</div>
 <div>💻 <strong><a href="https://github.com/electerm/electerm-web">electerm-web</a></strong> — Web app version running in browser (including mobile device)</div>
 
+<br>
+
 <div align="center">
     <img src="https://github.com/electerm/electerm-resource/raw/master/static/images/electerm-banner-1.jpg", alt="" />
 </div>
